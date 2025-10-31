@@ -1,0 +1,150 @@
+*{
+    margin: 0px;
+    font-family: 'Inter', sans-serif;
+    
+} 
+#logo {
+    margin-left: 50px;
+    margin-top: 50px;
+}
+
+#titulo-superior {
+    margin-left: 175px;
+    margin-top: 50px;
+   
+}
+
+#texto-menusuperior {
+    margin-left: 175px;
+    margin-top: 25px;
+}
+
+#menusuperior  {
+    color: aliceblue;
+    background-image: url('../imagens/fundo-menusuperior.svg');
+    padding-bottom: 100px;
+}
+
+#menuiformacional {
+    background-color: #eaece5;
+    display: grid;
+    grid-auto-flow: column;
+    columns: auto;
+    padding: 25px;
+}
+
+.icon {
+    display: flex
+    align-items: center;
+    padding: 15px;
+    margin-left: 60px;
+}
+
+.informativetext {
+    display: flex;
+    align-items: center;
+}
+
+#video-section {
+    display: grid;
+    grid-auto-flow: column;
+    columns: auto;
+}
+
+#video-title {
+    color: #247BA0;
+    margin-top: 50px;
+}
+
+#video {
+    margin: 50px 25px 50px 100px;
+}
+
+#carrosel {
+    background-color: #247BA0;
+    padding: 100px;
+}
+
+#titulo-carrosel {
+    color: white;
+    text-align: center;
+    font-size: 25px;
+}
+
+#div-cards {
+    display: grid;
+    grid-auto-flow: column;
+    margin-top: 50px;
+}
+
+.card {
+    margin-left: 50px;
+}
+
+#samantha {
+    display: none;
+}
+
+#left-arrow {
+    margin-top: 70px;
+    display: none;
+}
+
+.arrow {
+    margin-top: 60px;
+    cursor: pointer;
+}
+
+
+.arrow:hover {
+    transform: translateY(-7px);
+    transition-duration: 0.3s;
+}
+
+#formulario {
+    text-align: center;
+    
+}
+
+#form-title {
+    font-size: 25px;
+    margin: 25px;
+    color: #383838;
+}
+
+input{
+    margin:15px;
+    background-color: #EAECE5;
+    border: none;
+    padding-left: 15px;
+    width: 413px;
+    height: 53px;
+    font-size: 16px;
+    border-radius: 5px;
+    
+
+}
+
+#SubmitButton {
+    margin-top: 25px;
+    background-color: #247BA0;
+    color: white;
+    border: none;
+    text-align: center;
+    display: inline-block;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 10px;
+    margin-bottom: 50px;
+    width: 335px;
+    height: 53px;
+    font-weight: bolder;
+}
+
+button:hover {
+    transform: translateY(-7px);
+    transition-duration: 0.3s;
+    background-color: #318fb8;
+    color: white;
+    box-shadow: 0px 15px 20px rgba(37, 47, 135, 0.518);
+    }
